@@ -1,2 +1,2 @@
 # Kali Lab Notes
-- 2026-12-11:
+hi whoami, i am a **** u got it ???? ~~~/~~~
