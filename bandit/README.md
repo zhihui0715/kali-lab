@@ -8,6 +8,7 @@
 | 3 -> 4 | Done | 2026-12-13 | level-03.md |
 | 4 -> 5 | Done | 2026-12-14 | level-04.md |
 | 5 -> 6 | Done | 2026-12-18 | level-05.md |
-| 6 -> 7 | In progress | | |
+| 6 -> 7 | Done | 2027-01-01 | level-06.md |
+| 7 -> 8 | In progress | | |
 Passwords are never committed.
 
